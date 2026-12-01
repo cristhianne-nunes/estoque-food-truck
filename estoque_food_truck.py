@@ -126,5 +126,6 @@ while opcao != "5":
         
     else:
         print("Opção inválida! Digite um número de 1 a 5.")
+        
 
 
